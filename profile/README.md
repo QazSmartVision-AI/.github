@@ -1,6 +1,6 @@
 # QazSmartVision.AI
 
-We develop computer vision technologies and provide SDKs and solutions for identity verification, vehicle recognition, and video analytics.
+We develop computer vision technologies for face recognition, face liveness detection, deepfake detection, palm recognition, ID document verification, and license plate recognition. We offer SDKs for developers and solutions for identity verification and on-premises video analytics.
 
 ## NIST FRTE face recognition
 
