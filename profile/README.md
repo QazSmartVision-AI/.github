@@ -1,6 +1,16 @@
 # QazSmartVision.AI
 
-We develop computer vision technologies for face recognition, face liveness detection, deepfake detection, palm recognition, ID document verification, and license plate recognition. We offer SDKs for developers and solutions for identity verification and on-premises video analytics.
+QazSmartVision.AI builds computer vision for identity verification and video analytics. We ship it as SDKs for developers and as on-premises solutions.
+
+## Technologies
+ 
+**Identity AI**
+ 
+[Face Recognition](https://qazsmartvision.com/face-recognition) · [Face Liveness Detection](https://qazsmartvision.com/face-liveness-detection) · [Deepfake Detection](https://qazsmartvision.com/deepfake-detection) · [Facial Attribute Analysis](https://qazsmartvision.com/facial-attribute-analysis) · [Palm Recognition](https://qazsmartvision.com/palm-recognition) · [ID Document Verification](https://qazsmartvision.com/id-document-recognition-verification)
+ 
+**Vision AI**
+ 
+[License Plate Recognition](https://qazsmartvision.com/license-plate-recognition) · [Vehicle Type Recognition](https://qazsmartvision.com/vehicle-type-recognition) · [Fire & Smoke Detection](https://qazsmartvision.com/fire-smoke-detection) · [Shoplifting Detection](https://qazsmartvision.com/shoplifting-detection) · [Firearm Detection](https://qazsmartvision.com/firearm-detection)
 
 ## NIST FRTE face recognition
 
