@@ -6,11 +6,39 @@ Verify identities with face, palm, and ID document checks. Read license plates, 
 
 [Website](https://qazsmartvision.com/) · [Documentation](https://qazsmartvision.com/resources/documentation) · [Try online](https://web.qazsmartvision.com/) · [Hugging Face](https://huggingface.co/qazsmartvision) · [Request an evaluation](https://qazsmartvision.com/contact)
 
-## First in four NIST FRTE 1:1 tests
+## NIST FRTE face recognition
 
-Our face verification submission `qazsmartvisionai-004` ranked first in four tests in the **19 December 2025** results. It placed first on Visa–Border and Kiosk–Border at a false match rate of 1 in 1 million, and on Border–Border at false match rates of 1 in 1 million and 1 in 100,000. On Visa–Border, the **false non-match rate was 0.14%** at a **false match rate of 1 in 1 million**.
+Our submissions ranked in the **top three for both Visa–Border benchmarks** in NIST’s by-developer results.
 
-[NIST report card](https://face.nist.gov/frte/reportcards/11/qazsmartvisionai_004.html)
+| Evaluation | Submission | Rank | Visa–Border result | Ranking snapshot |
+| --- | --- | --- | --- | --- |
+| 1:1 verification | [`qazsmartvisionai-004`](https://face.nist.gov/frte/reportcards/11/qazsmartvisionai_004.html) | **#2** | 0.14% false non-match rate at a false match rate of 1 in 1 million | November 6, 2026 |
+| 1:N identification | [`qazsmartvisionai_002`](https://face.nist.gov/frte/reportcards/1N/qazsmartvisionai_002.pdf) | **#3** | 0.13% false negative identification rate at a 0.3% false positive identification rate, with 1.6 million people enrolled | November 30, 2026 |
+
+[See all 14 test conditions](https://www.qazsmartvision.com/face-recognition).
+
+## Technologies
+
+### Identity AI
+
+Verify identities with face, palm, and document checks.
+
+- [**Face Recognition**](https://qazsmartvision.com/face-recognition)
+- [**Face Liveness Detection**](https://qazsmartvision.com/face-liveness-detection)
+- [**Deepfake Detection**](https://qazsmartvision.com/deepfake-detection)
+- [**Facial Attribute Analysis**](https://qazsmartvision.com/facial-attribute-analysis)
+- [**Palm Recognition**](https://qazsmartvision.com/palm-recognition)
+- [**ID Document Recognition & Verification**](https://qazsmartvision.com/id-document-recognition-verification)
+
+### Vision AI
+
+Recognize vehicles and license plates, and flag events in camera footage for review.
+
+- [**License Plate Recognition**](https://qazsmartvision.com/license-plate-recognition)
+- [**Vehicle Type Recognition**](https://qazsmartvision.com/vehicle-type-recognition)
+- [**Fire & Smoke Detection**](https://qazsmartvision.com/fire-smoke-detection)
+- [**Shoplifting Detection**](https://qazsmartvision.com/shoplifting-detection)
+- [**Firearm Detection**](https://qazsmartvision.com/firearm-detection)
 
 ## Explore the SDKs
 
