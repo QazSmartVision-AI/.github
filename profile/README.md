@@ -1,20 +1,15 @@
 # QazSmartVision.AI
 
-**On-device and on-premises AI SDKs for face, palm, ID document and vehicle recognition, ranked #1 in NIST face recognition.**
+**Computer vision SDKs for identity verification and vehicle recognition, plus on-premises video analytics.**
 
-We build SDKs that match faces and palms, read identity documents and license plates, and flag
-events in camera footage. They run on Android, iOS, and your own Windows and Linux servers,
-depending on the product. Processing runs on the device or on your infrastructure, with no
-cloud inference, so images don't have to leave your systems.
+Verify identities with face, palm, and ID document checks. Read license plates, recognize vehicle attributes, and flag events in camera footage for review. Depending on the product, processing runs on Android or iOS devices or on your own Windows or Linux servers.
 
 [Website](https://qazsmartvision.com/) · [Documentation](https://qazsmartvision.com/resources/documentation) · [Try online](https://web.qazsmartvision.com/) · [Hugging Face](https://huggingface.co/qazsmartvision) · [Request an evaluation](https://qazsmartvision.com/contact)
 
-## 🏆 #1 in NIST face recognition
+## First in four NIST FRTE 1:1 tests
 
-In NIST's **19 December 2025** FRTE 1:1 results, our algorithm `qazsmartvisionai-004` ranked
-**first in four tests**: Visa–Border and Kiosk–Border at a false match rate of 1 in 1 million,
-and Border–Border at 1 in 1 million and 1 in 100,000. In the Visa–Border test it recorded a
-**0.14% false non-match rate** at a **false match rate of 1 in 1 million**.
+Our face verification submission `qazsmartvisionai-004` ranked first in four tests in the **19 December 2025** results. It placed first on Visa–Border and Kiosk–Border at a false match rate of 1 in 1 million, and on Border–Border at false match rates of 1 in 1 million and 1 in 100,000. On Visa–Border, the **false non-match rate was 0.14%** at a **false match rate of 1 in 1 million**.
+
 [NIST report card](https://face.nist.gov/frte/reportcards/11/qazsmartvisionai_004.html)
 
 ## Explore the SDKs
