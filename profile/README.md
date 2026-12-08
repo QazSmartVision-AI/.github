@@ -21,9 +21,9 @@ Computer vision SDKs for identity verification and vehicle recognition, plus on-
 
 ## NIST FRTE face recognition
 
-Visa–Border results from NIST’s by-developer tables.
+Results for algorithm `qazsmartvision-00X` from NIST's by-developer tables, Visa–Border dataset, as of Month YYYY.
 
-- **#2 in 1:1 verification** · 0.14% FNMR at 1 in 1 million FMR.
-- **#3 in 1:N identification** · 0.13% FNIR at 0.3% FPIR with 1.6 million enrolled.
+- **#2 in 1:1 verification** · 0.14% FNMR at FMR = 1 in 1,000,000
+- **#3 in 1:N identification** · 0.08% FNIR at FPIR = 0.3%, 1.6 million enrolled
 
-[Full benchmark results and test conditions](https://www.qazsmartvision.com/face-recognition#performance)
+[Full benchmark results and test conditions](https://qazsmartvision.com/face-recognition#performance)
