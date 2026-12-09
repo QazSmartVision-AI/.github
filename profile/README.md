@@ -1,6 +1,6 @@
-# QazSmartVision.ai
+# QazSmartVision.AI
 
-QazSmartVision.ai builds computer vision for identity verification and video analytics. We ship it as SDKs for developers and as on-premises solutions.
+QazSmartVision.AI builds computer vision for identity verification and video analytics. We ship it as SDKs for developers and as on-premises solutions.
 
 ## Technologies
  
