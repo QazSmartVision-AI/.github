@@ -27,7 +27,7 @@ Visa–Border results from NIST's by-developer tables.
 
 [Face SDK](https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS) detects faces, checks image sharpness and passive liveness, and supports 1:1 verification and 1:N identification. Face SDK Pro adds face attribute analysis. Both editions run offline on the device.
 
-**Sample apps** · [Android (Kotlin)](https://github.com/QazSmartVision-AI/FaceDemo-Android) · [iOS (SwiftUI)](https://github.com/QazSmartVision-AI/FaceDemo-iOS) · [Flutter](https://github.com/QazSmartVision-AI/FaceDemo-Flutter) · [React Native](https://github.com/QazSmartVision-AI/FaceDemo-React-Native) · [Ionic and Cordova](https://github.com/QazSmartVision-AI/FaceDemo-Ionic-Cordova) · [.NET MAUI](https://github.com/QazSmartVision-AI/FaceDemo-MAUI)
+**Sample apps** · [Android](https://github.com/QazSmartVision-AI/FaceDemo-Android) · [iOS](https://github.com/QazSmartVision-AI/FaceDemo-iOS) · [Flutter](https://github.com/QazSmartVision-AI/FaceDemo-Flutter) · [React Native](https://github.com/QazSmartVision-AI/FaceDemo-React-Native) · [Ionic and Cordova](https://github.com/QazSmartVision-AI/FaceDemo-Ionic-Cordova) · [.NET MAUI](https://github.com/QazSmartVision-AI/FaceDemo-MAUI)
 
 ### Face recognition for Windows and Linux
 
