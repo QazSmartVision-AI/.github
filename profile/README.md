@@ -11,16 +11,6 @@ Visa–Border results from NIST's by-developer tables.
 
 [NIST FRTE benchmark results](https://pages.nist.gov/frvt/)
 
-## Technologies
-
-**Identity AI**
-
-[Face Recognition](https://qazsmartvision.com/face-recognition) · [Face Liveness Detection](https://qazsmartvision.com/face-liveness-detection) · [Deepfake Detection](https://qazsmartvision.com/deepfake-detection) · [Facial Attribute Analysis](https://qazsmartvision.com/facial-attribute-analysis) · [Palm Recognition](https://qazsmartvision.com/palm-recognition) · [ID Document Verification](https://qazsmartvision.com/id-document-recognition-verification)
-
-**Vision AI**
-
-[License Plate Recognition](https://qazsmartvision.com/license-plate-recognition) · [Vehicle Type Recognition](https://qazsmartvision.com/vehicle-type-recognition) · [Fire & Smoke Detection](https://qazsmartvision.com/fire-smoke-detection) · [Shoplifting Detection](https://qazsmartvision.com/shoplifting-detection) · [Firearm Detection](https://qazsmartvision.com/firearm-detection)
-
 ## For developers
 
 ### Face recognition for Android and iOS
