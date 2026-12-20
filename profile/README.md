@@ -23,30 +23,25 @@ Visa–Border results from NIST's by-developer tables.
 
 ## For developers
 
-The SDKs run fully on the device, with no network connection. Use them on Android, iOS, or
-through a cross-platform framework.
+### Face recognition for Android and iOS
 
-**SDK**
+[Face SDK](https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS) detects faces, checks image sharpness and passive liveness, and supports 1:1 verification and 1:N identification. Face SDK Pro adds face attribute analysis. Both editions run offline on the device.
 
-- [FaceSDK-Mobile](https://github.com/QazSmartVision-AI/FaceSDK-Mobile): Android (AAR) and iOS
-  (XCFramework) SDKs, with links to every sample app.
+**Sample apps** · [Android (Kotlin)](https://github.com/QazSmartVision-AI/FaceDemo-Android) · [iOS (SwiftUI)](https://github.com/QazSmartVision-AI/FaceDemo-iOS) · [Flutter](https://github.com/QazSmartVision-AI/FaceDemo-Flutter) · [React Native](https://github.com/QazSmartVision-AI/FaceDemo-React-Native) · [Ionic and Cordova](https://github.com/QazSmartVision-AI/FaceDemo-Ionic-Cordova) · [.NET MAUI](https://github.com/QazSmartVision-AI/FaceDemo-MAUI)
 
-**Editions**
+### Face recognition for Windows and Linux
 
-- **Face SDK:** face detection, passive liveness, sharpness, and 1:1 and 1:N matching.
-- **Face SDK Pro:** everything in Face SDK, plus face attribute analysis (age, gender,
-  expression, mask, glasses, eye state, head pose).
+[Face SDK for Windows and Linux](https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux#downloads-and-guides) runs face recognition, passive liveness checks and deepfake detection locally on a CPU or NVIDIA GPU. Each package includes a C API for C/C++, a Python wrapper, an HTTP service and browser demos.
 
-**Sample apps**
+### Vehicle and license plate recognition for Android and iOS
 
-- [Android (Kotlin)](https://github.com/QazSmartVision-AI/FaceDemo-Android)
-- [iOS (SwiftUI)](https://github.com/QazSmartVision-AI/FaceDemo-iOS)
-- [Flutter (Dart)](https://github.com/QazSmartVision-AI/FaceDemo-Flutter)
-- [React Native (TypeScript)](https://github.com/QazSmartVision-AI/FaceDemo-React-Native)
-- [Ionic and Cordova (Angular and TypeScript)](https://github.com/QazSmartVision-AI/FaceDemo-Ionic-Cordova)
-- [.NET MAUI (C#)](https://github.com/QazSmartVision-AI/FaceDemo-MAUI)
+[ALPR SDK](https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS) detects vehicles and reads license plates offline from photos or a live camera feed. It can also identify vehicle colour, make, model, body style and plate country.
 
-Licenses are issued per edition, platform and app ID or bundle ID. [Contact us](#contact) to get one.
+**Sample apps** · [Android](https://github.com/QazSmartVision-AI/ALPR-Demo-Android) · [iOS](https://github.com/QazSmartVision-AI/ALPR-Demo-iOS) · [View screenshots and demo](https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS#sample-app-screenshots-and-video)
+
+### Mobile SDK licenses
+
+[Get a free 30-day trial](https://lic.qazsmartvision.com/) for your Android application ID or iOS bundle ID. [Contact us](#contact) for a perpetual license.
 
 ## Contact
 
