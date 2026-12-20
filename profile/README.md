@@ -15,13 +15,13 @@ Visa–Border results from NIST's by-developer tables.
 
 ### Face recognition for Android and iOS
 
-[Face SDK](https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS) detects faces, checks image sharpness and passive liveness, and supports 1:1 verification and 1:N identification. Face SDK Pro adds face attribute analysis. Both editions run offline on the device.
+[Face SDK for Android and iOS](https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS) detects faces, checks image sharpness and passive liveness, and supports 1:1 verification and 1:N identification. Face SDK Pro adds face attribute analysis. Both editions run offline on the device.
 
 **Sample apps** · [Android](https://github.com/QazSmartVision-AI/FaceDemo-Android) · [iOS](https://github.com/QazSmartVision-AI/FaceDemo-iOS) · [Flutter](https://github.com/QazSmartVision-AI/FaceDemo-Flutter) · [React Native](https://github.com/QazSmartVision-AI/FaceDemo-React-Native) · [Ionic and Cordova](https://github.com/QazSmartVision-AI/FaceDemo-Ionic-Cordova) · [.NET MAUI](https://github.com/QazSmartVision-AI/FaceDemo-MAUI)
 
 ### Face recognition for Windows and Linux
 
-[Face SDK](https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux#downloads-and-guides) runs face recognition, passive liveness checks and deepfake detection locally on a CPU or NVIDIA GPU. Each package includes a C API for C/C++, a Python wrapper, an HTTP service and browser demos.
+[Face SDK for Windows and Linux](https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux#downloads-and-guides) runs face recognition, passive liveness checks and deepfake detection locally on a CPU or NVIDIA GPU. Each package includes a C API for C/C++, a Python wrapper, an HTTP service and browser demos.
 
 ### Vehicle and license plate recognition for Android and iOS
 
