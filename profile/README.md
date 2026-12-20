@@ -23,6 +23,8 @@ Visa–Border results from NIST's by-developer tables.
 
 [Face SDK for Windows and Linux](https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux#downloads-and-guides) runs face recognition, passive liveness checks and deepfake detection locally on a CPU or NVIDIA GPU. Each package includes a C API for C/C++, a Python wrapper, an HTTP service and browser demos.
 
+**Sample apps (SDK ZIPs)** · [Windows CPU](https://pub-184dbbb947d04a9b96276b235bfe193c.r2.dev/FaceSDK-Windows-CPU-1.0.0.zip) · [Windows GPU](https://pub-184dbbb947d04a9b96276b235bfe193c.r2.dev/FaceSDK-Windows-GPU-1.0.0.zip) · [Linux CPU](https://pub-184dbbb947d04a9b96276b235bfe193c.r2.dev/FaceSDK-Linux-CPU-1.0.0.zip) · [Linux GPU](https://pub-184dbbb947d04a9b96276b235bfe193c.r2.dev/FaceSDK-Linux-GPU-1.0.0.zip)
+
 ### Vehicle and license plate recognition for Android and iOS
 
 [ALPR SDK for Android and iOS](https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS) detects vehicles and reads license plates offline from photos or a live camera feed. It can also identify vehicle colour, make, model, body style and plate country.
