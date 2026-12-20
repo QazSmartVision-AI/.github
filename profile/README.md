@@ -37,7 +37,7 @@ Visa–Border results from NIST's by-developer tables.
 
 [ALPR SDK](https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS) detects vehicles and reads license plates offline from photos or a live camera feed. It can also identify vehicle colour, make, model, body style and plate country.
 
-**Sample apps** · [Android](https://github.com/QazSmartVision-AI/ALPR-Demo-Android) · [iOS](https://github.com/QazSmartVision-AI/ALPR-Demo-iOS) · [View screenshots and demo](https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS#sample-app-screenshots-and-video)
+**Sample apps** · [Android](https://github.com/QazSmartVision-AI/ALPR-Demo-Android) · [iOS](https://github.com/QazSmartVision-AI/ALPR-Demo-iOS)
 
 ### Mobile SDK licenses
 
