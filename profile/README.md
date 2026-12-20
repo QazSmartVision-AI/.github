@@ -21,7 +21,7 @@ Visa–Border results from NIST's by-developer tables.
 
 ### Face recognition for Windows and Linux
 
-[Face SDK for Windows and Linux](https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux#downloads-and-guides) runs face recognition, passive liveness checks and deepfake detection locally on a CPU or NVIDIA GPU. Each package includes a C API for C/C++, a Python wrapper, an HTTP service and browser demos.
+[Face SDK](https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux#downloads-and-guides) runs face recognition, passive liveness checks and deepfake detection locally on a CPU or NVIDIA GPU. Each package includes a C API for C/C++, a Python wrapper, an HTTP service and browser demos.
 
 ### Vehicle and license plate recognition for Android and iOS
 
