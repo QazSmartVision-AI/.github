@@ -1,6 +1,6 @@
 # QazSmartVision.AI
 
-QazSmartVision.AI builds computer vision for identity verification and video analytics. We ship it as SDKs for developers and as on-premises solutions.
+QazSmartVision.AI develops face recognition, liveness detection, license plate recognition, and AI-powered video analytics. Our SDKs run offline across mobile, desktop, and server platforms.
 
 ## NIST FRTE face recognition
 
