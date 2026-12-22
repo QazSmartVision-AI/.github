@@ -33,9 +33,9 @@ Visa–Border results from NIST's by-developer tables.
 
 ### SDK licenses
 
-**Android and iOS** · [Get a free 30-day trial](https://lic.qazsmartvision.com/) for your Android application ID or iOS bundle ID. [Contact us](#contact) for a perpetual license.
+[Get a free 30-day trial](https://lic.qazsmartvision.com/) for Android, iOS, Windows or Linux. Enter your application ID for Android, bundle ID for iOS or machine ID for Windows and Linux.
 
-**Windows and Linux** · [Contact us](#contact) for a Face SDK license file. For a machine-specific license, include the machine ID from the [activation instructions in your platform guide](https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux#downloads-and-guides).
+[Contact us](#contact) for a perpetual license.
 
 ## Contact
 
