@@ -7,7 +7,7 @@ QazSmartVision.AI develops face recognition, liveness detection, license plate r
 Visa–Border results from NIST's by-developer tables.
 
 - **#2 in 1:1 verification** · 0.14% FNMR at FMR = 1 in 1,000,000
-- **#3 in 1:N identification** · 0.08% FNIR at FPIR = 0.3%, 1.6 million enrolled
+- **#3 in 1:N identification** · 0.08% FNIR, top match (no threshold), 1.6 million enrolled
 
 [NIST FRTE benchmark results](https://pages.nist.gov/frvt/)
 
