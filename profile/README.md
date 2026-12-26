@@ -1,6 +1,8 @@
 # QazSmartVision.AI
 
-QazSmartVision.AI develops face recognition, liveness detection, license plate recognition, and AI-powered video analytics. Our SDKs run offline across mobile, desktop, and server platforms.
+QazSmartVision.AI develops face recognition, liveness detection, palm recognition, license plate recognition, and AI-powered video analytics. Our SDKs run offline across mobile, desktop, and server platforms.
+
+[Free 30-day trial](https://lic.qazsmartvision.com/) · [Live demo](https://web.qazsmartvision.com/) · [Documentation](https://qazsmartvision.com/docs) · [Website](https://qazsmartvision.com)
 
 ## NIST FRTE face recognition
 
