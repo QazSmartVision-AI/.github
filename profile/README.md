@@ -31,6 +31,12 @@ Visa–Border results from NIST's by-developer tables.
 
 **Sample apps** · [Android (Kotlin)](https://github.com/QazSmartVision-AI/ALPR-Demo-Android) · [iOS (Swift)](https://github.com/QazSmartVision-AI/ALPR-Demo-iOS) · [Flutter](https://github.com/QazSmartVision-AI/ALPR-Demo-Flutter) · [React Native](https://github.com/QazSmartVision-AI/ALPR-Demo-React-Native) · [Ionic and Cordova](https://github.com/QazSmartVision-AI/ALPR-Demo-Ionic-Cordova) · [.NET MAUI](https://github.com/QazSmartVision-AI/ALPR-Demo-MAUI)
 
+### Palm recognition for Android and iOS
+
+[Palm SDK for Android and iOS](https://github.com/QazSmartVision-AI/PalmSDK-Android-iOS) detects and recognizes palms in photos or a live camera feed. You can enroll and identify palms directly on the device, even offline.
+
+**Sample apps** · [Android (Kotlin)](https://github.com/QazSmartVision-AI/PalmDemo-Android) · [iOS (Swift)](https://github.com/QazSmartVision-AI/PalmDemo-iOS)
+
 ### SDK licenses
 
 [Get a free 30-day trial](https://lic.qazsmartvision.com/) for Android, iOS, Windows or Linux. Enter your application ID for Android, bundle ID for iOS or machine ID for Windows and Linux.
