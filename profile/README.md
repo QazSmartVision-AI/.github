@@ -37,7 +37,7 @@ Visa–Border results from NIST's by-developer tables.
 
 [Palm SDK for Android and iOS](https://github.com/QazSmartVision-AI/PalmSDK-Android-iOS) detects and recognizes palms in photos or a live camera feed. You can enroll and identify palms directly on the device, even offline.
 
-**Sample apps** · [Android (Kotlin)](https://github.com/QazSmartVision-AI/PalmDemo-Android) · [iOS (Swift)](https://github.com/QazSmartVision-AI/PalmDemo-iOS)
+**Sample apps** · [Android (Kotlin)](https://github.com/QazSmartVision-AI/PalmDemo-Android) · [iOS (Swift)](https://github.com/QazSmartVision-AI/PalmDemo-iOS) · [Flutter](https://github.com/QazSmartVision-AI/PalmDemo-Flutter) · [React Native](https://github.com/QazSmartVision-AI/PalmDemo-React-Native) · [Ionic and Cordova](https://github.com/QazSmartVision-AI/PalmDemo-Ionic-Cordova) · [.NET MAUI](https://github.com/QazSmartVision-AI/PalmDemo-MAUI)
 
 ### SDK licenses
 
