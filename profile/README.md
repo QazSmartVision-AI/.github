@@ -33,9 +33,10 @@ Vehicle detection and license plate reading, plus vehicle colour, make, model, b
 
 ### Palm recognition
 
-Palm detection, enrollment and identification from photos or a live camera feed.
+Palm detection and matching from photos or a camera. The mobile SDK enrolls and identifies palms, and the desktop SDK compares two palms (1:1 verification).
 
 - **[Android and iOS SDK](https://github.com/QazSmartVision-AI/PalmSDK-Android-iOS)** · Samples: [Android](https://github.com/QazSmartVision-AI/PalmDemo-Android) · [iOS](https://github.com/QazSmartVision-AI/PalmDemo-iOS) · [Flutter](https://github.com/QazSmartVision-AI/PalmDemo-Flutter) · [React Native](https://github.com/QazSmartVision-AI/PalmDemo-React-Native) · [Ionic/Cordova](https://github.com/QazSmartVision-AI/PalmDemo-Ionic-Cordova) · [.NET MAUI](https://github.com/QazSmartVision-AI/PalmDemo-MAUI)
+- **[Windows and Linux SDK](https://github.com/QazSmartVision-AI/PalmSDK-Windows-Linux)** · Downloads: [Windows CPU](https://pub-477f1dbee5bb44a3a74d9375e4244465.r2.dev/PalmSDK-Windows-CPU.zip) · [Windows GPU](https://pub-477f1dbee5bb44a3a74d9375e4244465.r2.dev/PalmSDK-Windows-GPU.zip) · [Linux CPU](https://pub-477f1dbee5bb44a3a74d9375e4244465.r2.dev/PalmSDK-Linux-CPU.tar.xz) · [Linux GPU](https://pub-477f1dbee5bb44a3a74d9375e4244465.r2.dev/PalmSDK-Linux-GPU.tar.xz)
 
 ### SDK licenses
 
